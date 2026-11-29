@@ -1,5 +1,29 @@
 # Sonixy Releases
 
+## v1.4.12
+
+- File: `Sonixy-v1.4.12-code24-release.apk` (also `Sonixy-v1.4.12-code24-release.aab`)
+- Version name: `1.4.12`
+- Version code: `24`
+- Application ID: `com.nourddinak.sonixy`
+- SHA-256: `32D0D603B91A1B0A004A0EC5BBBC6C04E632A2DB77F2E39F1778707441DDC3FD`
+- AAB SHA-256: `B9FE305BA1B5780C442CA0A670B801BCAF7CC73D8984977E2AE2A08488E3930E`
+
+**Sonixy Connect 2.0.7** (Companion for Windows and Mac)
+- Windows: `Sonixy-Connect-Setup-2.0.7.exe`, auto-updater `latest.yml`
+  - SHA-256: `1DF42A411555D73E77FA15BBD42408ED39A4CACD7E4F4AAEA8EFEC6EDD0AFFDE`
+- Mac (universal: Intel & Apple silicon, macOS 12+): `Sonixy-Connect-2.0.7-mac.dmg`
+  - SHA-256: `30602ABD9544016D12B00EE4DFD03E7B0933390701E5D8E4B16657DEC0C6DE25`
+
+### Release Notes
+
+- **Watch** (off by default, Settings → Watch tab): music videos as a full-screen vertical feed. Clip sound plays each clip with its own sound; Song plays it over the song. New videos keep their sound; older ones get it with **Get sound**.
+- **Artist links** from Spotify, YouTube Music, Deezer, Apple Music and Tidal become a playlist of the artist's 100 most popular songs, named after them.
+- **Get music video** for a song (⋯ menu) or a whole playlist (Wi-Fi).
+- **Connect with USB** (phone + Connect 2.0.7): play through the computer over a cable, falls back to Wi-Fi when unplugged. **Switch between computers** in one tap.
+- **Player bar**: music video and crossfade buttons, endless sideways swipe; the player fits small screens better.
+- **Connect mini player**: taskbar thumbnail buttons (Windows) and the song in Windows' media overlay / macOS Now Playing.
+
 ## v1.4.11
 
 - File: `Sonixy-v1.4.11-code23-release.apk` (also `Sonixy-v1.4.11-code23-release.aab`)
