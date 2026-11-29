@@ -12,7 +12,7 @@
 
 ## Product summary
 
-Sonixy is an Android music player and downloader. Its website says users can paste supported music and media links to find tracks, organize/tag audio with artwork, and use synced lyrics and offline playback. Sonixy Connect lets users play phone audio through a paired Windows PC or Mac on the local network.
+Sonixy is an Android music player and downloader. Its website says users can paste supported music and media links to find tracks, organize/tag audio with artwork, and use synced lyrics and offline playback. It can also download official music videos (shown in the player and in an optional full-screen Watch feed), translate lyrics into 14 languages, and turn an artist's profile link into a playlist of their most popular songs. Sonixy Connect lets users play phone audio through a paired Windows PC or Mac over the local network or a USB cable.
 
 The project lists Spotify, YouTube Music, SoundCloud, Bandcamp, Deezer, Apple Music, Tidal, Mixcloud, YouTube, TikTok, Instagram, X, Facebook, Vimeo, Dailymotion, and Twitch among supported sources. Source support may change; consult the official README and current release notes.
 
