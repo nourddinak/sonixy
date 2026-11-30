@@ -1,5 +1,18 @@
 # Sonixy Releases
 
+## Sonixy Connect 2.0.8 (release `v1.4.12-connect`)
+
+- Windows: `Sonixy-Connect-Setup-2.0.8.exe`, auto-updater `latest.yml`
+  - SHA-256: `C96B1B82F183C2136098E1997EDEEB915EDF0E905547F487BFCBA7FBE836FA4E`
+- Mac: `Sonixy-Connect-2.0.8-mac.dmg` (built automatically)
+- Android: unchanged, still v1.4.12 (the same APK is attached).
+
+### Release Notes
+
+- **Update alerts in the tray:** a green dot on the tray icon while an update is downloading or ready, a line in the tooltip and the menu, and one notification per version. Click it to restart into the update.
+- **Website link** to sonixy.bridgeapi.top in the setup steps, Settings and the tray menu.
+- Packaged for the **Microsoft Store** too (the Store version gets its updates from the Store).
+
 ## v1.4.12
 
 - File: `Sonixy-v1.4.12-code24-release.apk` (also `Sonixy-v1.4.12-code24-release.aab`)
