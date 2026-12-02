@@ -7,6 +7,7 @@
 - Homepage: https://nourddinak.github.io/sonixy/
 - Download and installation guide: https://nourddinak.github.io/sonixy/downloads/
 - Official releases: https://github.com/nourddinak/sonixy/releases/latest
+- Microsoft Store (Sonixy Connect for Windows): https://apps.microsoft.com/detail/9N9PR4LNWMGZ
 - Repository: https://github.com/nourddinak/sonixy
 - Changelog: https://github.com/nourddinak/sonixy/blob/master/RELEASES.md
 
@@ -18,7 +19,7 @@ The project lists Spotify, YouTube Music, SoundCloud, Bandcamp, Deezer, Apple Mu
 
 ## Downloads and compatibility
 
-Use the official Releases page for current installers and version information. The project README currently describes Android 7.0+, Windows 10/11, and macOS 12+ support. Verify the SHA-256 checksums published in the README before installing.
+Use the official Releases page for current installers and version information. Sonixy Connect for Windows is also available on the Microsoft Store at https://apps.microsoft.com/detail/9N9PR4LNWMGZ. The project README currently describes Android 7.0+, Windows 10/11, and macOS 12+ support. Verify the SHA-256 checksums published in the README before installing.
 
 ## Important notes
 

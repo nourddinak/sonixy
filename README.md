@@ -16,6 +16,8 @@ Paste a link from **Spotify, YouTube, SoundCloud, Deezer, Apple Music, TikTok** 
 [![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
 [![macOS](https://img.shields.io/badge/macOS-12%2B-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
+<br/>
+[<img src="https://get.microsoft.com/images/en-us%20light.svg" alt="Get Sonixy Connect from the Microsoft Store" height="44" />](https://apps.microsoft.com/detail/9N9PR4LNWMGZ)
 
 **[🌐 Website](https://nourddinak.github.io/sonixy/)** ·
 **[📥 Download](https://github.com/nourddinak/sonixy/releases/latest)** ·
@@ -43,7 +45,15 @@ Paste a link from **Spotify, YouTube, SoundCloud, Deezer, Apple Music, TikTok** 
 | **Windows** (10 / 11): Sonixy Connect | **v2.0.8** | ~103.7 MB | [**Sonixy-Connect-Setup-2.0.8.exe**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12-connect/Sonixy-Connect-Setup-2.0.8.exe) |
 | **macOS** (12+, Intel & Apple silicon): Sonixy Connect | **v2.0.7** | ~210.1 MB | [**Sonixy-Connect-2.0.7-mac.dmg**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12/Sonixy-Connect-2.0.7-mac.dmg) |
 
-> Only download Sonixy from this repository's [Releases page](https://github.com/nourddinak/sonixy/releases) or the [official website](https://nourddinak.github.io/sonixy/). Check the SHA-256 hashes [below](#-verify-your-download).
+<div align="center">
+
+<a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ"><img src=".github/assets/microsoft-store-icon.png" alt="Sonixy Connect app icon on the Microsoft Store" width="72" height="72" /></a>
+
+<a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ"><b>Get Sonixy Connect from the Microsoft Store</b></a>
+
+</div>
+
+> Only download Sonixy from this repository's [Releases page](https://github.com/nourddinak/sonixy/releases), the [Microsoft Store](https://apps.microsoft.com/detail/9N9PR4LNWMGZ), or the [official website](https://nourddinak.github.io/sonixy/). Check the SHA-256 hashes [below](#-verify-your-download).
 
 ---
 
@@ -101,8 +111,8 @@ Paste a link from **Spotify, YouTube, SoundCloud, Deezer, Apple Music, TikTok** 
 <details>
 <summary><b>Windows</b></summary>
 
-1. Download [**`Sonixy-Connect-Setup-2.0.8.exe`**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12-connect/Sonixy-Connect-Setup-2.0.8.exe).
-2. Run the installer. On first launch, allow the admin prompt once so your phone can reach the PC on any network.
+1. Install Sonixy Connect from the [**Microsoft Store**](https://apps.microsoft.com/detail/9N9PR4LNWMGZ), or download [**`Sonixy-Connect-Setup-2.0.8.exe`**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12-connect/Sonixy-Connect-Setup-2.0.8.exe).
+2. Run the installer (or open the Store page and click **Install**). On first launch, allow the admin prompt once so your phone can reach the PC on any network.
 3. On your phone, open the player, tap the cast icon, pick your PC and click **Allow** on the PC.
 4. Updates install automatically from then on.
 
@@ -148,6 +158,11 @@ Yes. Sonixy is free to download and use, with no ads, no subscription and no acc
 <details>
 <summary><b>Is it on the Google Play Store?</b></summary>
 Not yet. Install the APK from the <a href="https://github.com/nourddinak/sonixy/releases/latest">Releases page</a>.
+</details>
+
+<details>
+<summary><b>Is Sonixy Connect on the Microsoft Store?</b></summary>
+Yes. Sonixy Connect for Windows is available on the <a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ">Microsoft Store</a>. You can also install it with the direct <code>.exe</code> above; both update automatically.
 </details>
 
 <details>

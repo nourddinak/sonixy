@@ -424,6 +424,23 @@
             font-family: 'JetBrains Mono', monospace;
         }
 
+        .ms-store-link {
+            display: inline-flex;
+            margin-top: 0.9rem;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .ms-store-link:hover {
+            transform: scale(1.03);
+            opacity: 0.95;
+        }
+
+        .ms-store-link img {
+            display: block;
+            width: auto;
+            height: 44px;
+        }
+
         /* Features Section */
         .section-header {
             text-align: center;
@@ -592,6 +609,14 @@
             font-size: 0.92rem;
             color: var(--text-muted);
             line-height: 1.5;
+        }
+
+        .step-item a {
+            color: #c4b5fd;
+        }
+
+        .step-item a:hover {
+            color: #ddd6fe;
         }
 
         .step-num {
@@ -782,6 +807,10 @@
                             <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/>
                         </svg>
                         <span>Download .exe</span>
+                    </a>
+
+                    <a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ" id="ms-store-btn" class="ms-store-link" target="_blank" rel="noopener" aria-label="Get Sonixy Connect from the Microsoft Store">
+                        <img src="https://get.microsoft.com/images/en-us%20light.svg" alt="Get it from Microsoft" width="161" height="44" loading="lazy">
                     </a>
 
                     <div class="dl-meta-info">
@@ -990,11 +1019,11 @@
                     <ul class="step-list">
                         <li class="step-item">
                             <span class="step-num">1</span>
-                            <span>Click the <strong>Download .exe</strong> button to get the installer.</span>
+                            <span>Install Sonixy Connect from the <a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ" target="_blank" rel="noopener">Microsoft Store</a>, or click the <strong>Download .exe</strong> button for the direct installer.</span>
                         </li>
                         <li class="step-item">
                             <span class="step-num">2</span>
-                            <span>Run <code>Sonixy-Connect-Setup-2.0.8.exe</code>. On first launch, allow the admin prompt once so your phone can reach the PC on any network.</span>
+                            <span>Run <code>Sonixy-Connect-Setup-2.0.8.exe</code> (or click <strong>Install</strong> in the Store). On first launch, allow the admin prompt once so your phone can reach the PC on any network.</span>
                         </li>
                         <li class="step-item">
                             <span class="step-num">3</span>
@@ -1039,6 +1068,7 @@
 
                 <ul class="footer-links">
                     <li><a href="https://github.com/nourddinak/sonixy" target="_blank" class="footer-link">GitHub Repo</a></li>
+                    <li><a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ" target="_blank" class="footer-link">Microsoft Store</a></li>
                     <li><a href="privacy/" class="footer-link">Privacy</a></li>
                     <li><a href="https://github.com/nourddinak/sonixy/releases" target="_blank" class="footer-link">All Releases</a></li>
                     <li><a href="https://github.com/nourddinak/sonixy/issues" target="_blank" class="footer-link">Report Issue</a></li>
