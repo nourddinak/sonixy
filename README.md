@@ -8,7 +8,7 @@
 
 A free music downloader and offline player for Android. Paste a song, album, playlist or artist link and get clean, tagged files with cover art, synced lyrics and even the music video. Then play them through your PC or Mac with **Sonixy Connect**.
 
-[![Download](https://img.shields.io/github/v/release/nourddinak/sonixy?label=download&style=for-the-badge&color=8b5cf6&logo=android&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
+[![Download](https://img.shields.io/github/v/release/nourddinak/sonixy?filter=%21%2A-connect&label=download&style=for-the-badge&color=8b5cf6&logo=android&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/nourddinak/sonixy/total?label=downloads&style=for-the-badge&color=06b6d4)](https://github.com/nourddinak/sonixy/releases)
 [![Stars](https://img.shields.io/github/stars/nourddinak/sonixy?style=for-the-badge&color=eab308&logo=github)](https://github.com/nourddinak/sonixy/stargazers)
 
