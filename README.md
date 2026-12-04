@@ -4,131 +4,160 @@
 
 # Sonixy
 
-### Free music downloader & offline player for Android, with Sonixy Connect for Windows and Mac
+### Paste a link. Keep the music. Play it anywhere.
 
-Paste a link from **Spotify, YouTube, SoundCloud, Deezer, Apple Music, TikTok** and more, and get properly tagged tracks with album art and synced lyrics, ready to play offline.
+A free music downloader and offline player for Android. Paste a song, album, playlist or artist link and get clean, tagged files with cover art, synced lyrics and even the music video. Then play them through your PC or Mac with **Sonixy Connect**.
 
-[![Latest Release](https://img.shields.io/github/v/release/nourddinak/sonixy?label=Latest&style=for-the-badge&color=8b5cf6)](https://github.com/nourddinak/sonixy/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/nourddinak/sonixy/total?label=Downloads&style=for-the-badge&color=06b6d4)](https://github.com/nourddinak/sonixy/releases)
-[![Stars](https://img.shields.io/github/stars/nourddinak/sonixy?style=for-the-badge&color=eab308)](https://github.com/nourddinak/sonixy/stargazers)
-[![License: Freeware](https://img.shields.io/badge/License-Freeware-10b981?style=for-the-badge)](LICENSE)
-<br/>
-[![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
-[![macOS](https://img.shields.io/badge/macOS-12%2B-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
-<br/>
+[![Download](https://img.shields.io/github/v/release/nourddinak/sonixy?label=download&style=for-the-badge&color=8b5cf6&logo=android&logoColor=white)](https://github.com/nourddinak/sonixy/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/nourddinak/sonixy/total?label=downloads&style=for-the-badge&color=06b6d4)](https://github.com/nourddinak/sonixy/releases)
+[![Stars](https://img.shields.io/github/stars/nourddinak/sonixy?style=for-the-badge&color=eab308&logo=github)](https://github.com/nourddinak/sonixy/stargazers)
+
+![Android 7+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)
+![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white)
+![macOS 12+](https://img.shields.io/badge/macOS-12%2B-000000?logo=apple&logoColor=white)
+![No ads, no tracking](https://img.shields.io/badge/ads%20%26%20tracking-none-blue)
+![No account](https://img.shields.io/badge/account-not%20needed-blue)
+[![Freeware](https://img.shields.io/badge/license-freeware-10b981)](LICENSE)
+
 [<img src="https://get.microsoft.com/images/en-us%20light.svg" alt="Get Sonixy Connect from the Microsoft Store" height="44" />](https://apps.microsoft.com/detail/9N9PR4LNWMGZ)
 
-**[🌐 Website](https://nourddinak.github.io/sonixy/)** ·
-**[📥 Download](https://github.com/nourddinak/sonixy/releases/latest)** ·
-**[📋 Changelog](RELEASES.md)** ·
-**[🐞 Report a bug](https://github.com/nourddinak/sonixy/issues/new)**
+[**⬇️ Download for Android**](https://github.com/nourddinak/sonixy/releases/latest) &nbsp;·&nbsp;
+[Website](https://sonixy.bridgeapi.top/) &nbsp;·&nbsp;
+[Features](#-features) &nbsp;·&nbsp;
+[Install](#-install) &nbsp;·&nbsp;
+[FAQ](#-faq) &nbsp;·&nbsp;
+[Changelog](RELEASES.md)
 
 <br/>
 
-<img src=".github/assets/screenshots/downloader.jpg" alt="Downloader" width="16%" />
-<img src=".github/assets/screenshots/library.jpg" alt="Library" width="16%" />
-<img src=".github/assets/screenshots/player.jpg" alt="Player" width="16%" />
-<img src=".github/assets/screenshots/drive-mode.jpg" alt="Drive Mode" width="16%" />
-<img src=".github/assets/screenshots/desktop-sync.jpg" alt="Desktop sync" width="16%" />
-<img src=".github/assets/screenshots/settings.jpg" alt="Settings" width="16%" />
+<img src=".github/assets/screenshots/downloader.jpg" alt="Paste a link and download" width="19%" />
+<img src=".github/assets/screenshots/album.jpg" alt="An album in the library" width="19%" />
+<img src=".github/assets/screenshots/lyrics-translate.jpg" alt="Synced lyrics, translated in one tap" width="19%" />
+<img src=".github/assets/screenshots/music-video.jpg" alt="The music video playing in the player" width="19%" />
+<img src=".github/assets/screenshots/watch.jpg" alt="Watch: a full-screen feed of your music videos" width="19%" />
 
 </div>
 
----
-
-## 📥 Download
-
-| Platform | Version | Size | Download |
-| :--- | :---: | :---: | :--- |
-| **Android** (7.0+) | **v1.4.12** | ~37.3 MB | [**Sonixy-v1.4.12-code24-release.apk**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12/Sonixy-v1.4.12-code24-release.apk) |
-| **Windows** (10 / 11): Sonixy Connect | **v2.0.8** | ~103.7 MB | [**Sonixy-Connect-Setup-2.0.8.exe**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12-connect/Sonixy-Connect-Setup-2.0.8.exe) |
-| **macOS** (12+, Intel & Apple silicon): Sonixy Connect | **v2.0.7** | ~210.1 MB | [**Sonixy-Connect-2.0.7-mac.dmg**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12/Sonixy-Connect-2.0.7-mac.dmg) |
-
-<div align="center">
-
-<a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ"><img src=".github/assets/microsoft-store-icon.png" alt="Sonixy Connect app icon on the Microsoft Store" width="72" height="72" /></a>
-
-<a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ"><b>Get Sonixy Connect from the Microsoft Store</b></a>
-
-</div>
-
-> Only download Sonixy from this repository's [Releases page](https://github.com/nourddinak/sonixy/releases), the [Microsoft Store](https://apps.microsoft.com/detail/9N9PR4LNWMGZ), or the [official website](https://nourddinak.github.io/sonixy/). Check the SHA-256 hashes [below](#-verify-your-download).
+> [!IMPORTANT]
+> **New: Sonixy Connect is on the [Microsoft Store](https://apps.microsoft.com/detail/9N9PR4LNWMGZ).** Play your phone's music through your PC, over Wi-Fi or a USB cable. Recent versions also brought **lyrics translation**, **music videos with a Watch feed**, **artist links** and **update alerts in the tray**. See the [changelog](RELEASES.md).
 
 ---
 
-## ✨ Why Sonixy
+## 🤔 Why Sonixy
 
-- 🔗 **One link, any source.** Single tracks, albums, playlists and artist pages.
-- 🏷️ **Clean files.** Title, artist, album, year, track number and high-res cover art written into every file.
-- 🎤 **Synced lyrics.** Karaoke-style timed lyrics, fetched automatically from LRCLib and saved as `.lrc`.
-- 📴 **Built for offline.** Your music lives on your device, organized by folders, artists, albums and playlists.
-- 🆓 **Free, no ads, no account.**
+Streaming apps rent you your music: songs disappear, downloads expire, and offline mode needs a subscription. Sonixy saves real audio files on **your** phone, tagged the way a music library should be, so they play anywhere, forever, with or without internet.
 
-## 🌍 Supported sources
+| You paste | You get |
+| --- | --- |
+| A **song** link | The song, with its title, artist, album, year, track number and high-res cover |
+| An **album** link | The whole album, every song tagged with the same album and album artist |
+| A **playlist** link | Every song, in a playlist of the same name |
+| An **artist** link | That artist's 100 most popular songs, in a playlist named after them |
 
-| Music |
-| :--- |
-| Spotify · YouTube Music · SoundCloud · Bandcamp · Deezer · Apple Music · Tidal · Mixcloud |
+## ✨ Features
 
-## 🚀 Features
+| | |
+|---|---|
+| 🔗 **Any link, any source** | Spotify, YouTube Music, SoundCloud, Bandcamp, Deezer, Apple Music, Tidal, Mixcloud and more. Sonixy finds the right song by the right artist. |
+| 🏷️ **Clean, complete tags** | Title, artist, album, album artist, year, track number and cover art written into every file, so any player shows them right. |
+| 🎤 **Synced lyrics, translated** | Lyrics that follow the song line by line, also on the lock screen. One tap translates them into 14 languages, shown under each line. |
+| 🎬 **Music videos & Watch** | Save a song's official video and see it play behind the player, in sync. Turn on **Watch** for a full-screen feed of your clips: swipe up for the next one. |
+| ⚡ **Fast downloads that keep going** | Up to 15 songs at a time with a live speed meter. A dropped connection or a locked screen doesn't stop a playlist: it waits and carries on. |
+| 📚 **A real library** | Playlists, Albums, Artists and Favorites, with search, batch move and delete. Each artist's page lists their songs album by album. |
+| 🎚️ **A player that feels good** | Smooth on budget phones, a swipeable tools bar, crossfade up to 30 seconds, repeat, shuffle and a sleep timer. |
+| 🚗 **Drive Mode** | Big buttons and swipe gestures for the car. |
+| 💻 **Sonixy Connect** | Plays your phone's music through your Windows PC or Mac, over Wi-Fi or a USB cable, in step with the phone. Control it from the taskbar or your media keys. |
+| 🔔 **Always up to date** | Sonixy tells you when a new version is out and installs it in one tap. Sonixy Connect updates itself. |
+| 🔐 **Private** | No ads, no analytics, no account. Your music never leaves your devices. |
 
-### Downloader
-- Fast downloads that keep running with the screen off, thanks to a foreground keep-alive service.
-- Smart track matching and metadata tagging, with a logo and colour for each source.
+## 📥 Install
 
-### Android player
-- Smooth 60 fps Jetpack Compose UI with a swipe-to-dismiss full-screen player.
-- Library tabs for **Folders, Artists, Albums and Playlists**, with batch move, delete and search.
-- 🚗 **Drive Mode**: a high-contrast AMOLED in-car screen with big 80 dp touch targets and swipe-to-skip.
-- 🎬 **Music videos**: optionally save a song's official music video (VP9, small files) and watch it in the player, synced to the music.
-- 🎚️ **Crossfade** up to 30 seconds, gapless playback, and a pause when headphones come out.
-- ⏱️ **Sleep timer**, Reels-style music video feed, and an in-app feedback hub.
+### Android
+
+1. On your phone, open the **[latest release](https://github.com/nourddinak/sonixy/releases/latest)** and download the `.apk`.
+2. Open it. The first time, Android asks to allow installs from your browser or file manager. Allow it.
+3. Open Sonixy, paste a link and tap **Download**.
+
+**Requires Android 7.0 or newer.** Sonixy isn't on Google Play: get it from [GitHub Releases](https://github.com/nourddinak/sonixy/releases) or the [website](https://sonixy.bridgeapi.top/).
+
+> [!TIP]
+> Every release is signed with the same key, so updates install over the old version. Check the SHA-256 of each file [below](#-verify-your-download).
 
 ### Sonixy Connect (Windows & Mac)
-- 🔊 Plays whatever Sonixy is playing on your phone through your computer's speakers.
-- 📡 Pair once over Wi-Fi (or scan a QR code); after that it reconnects by itself.
-- 📱 Choose on the phone whether it stays silent or plays too. If the PC drops, the music pauses.
-- 🛡️ Fixes Windows Firewall for you with one admin prompt, so it works on Public networks too.
-- 🖼️ Album art that fades softly into a glow of its own colours.
-- ⚙️ Settings for *Start with Windows* / *Open at login*, and an update banner: one click to restart into a new version (Mac: one click to download it).
-- Automatic updates on Windows.
 
----
+| Platform | Get it |
+| :--- | :--- |
+| **Windows** 10 / 11 | [**Microsoft Store**](https://apps.microsoft.com/detail/9N9PR4LNWMGZ) or [**Sonixy-Connect-Setup-2.0.8.exe**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12-connect/Sonixy-Connect-Setup-2.0.8.exe) |
+| **macOS** 12+ (Intel & Apple silicon) | [**Sonixy-Connect-2.0.7-mac.dmg**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12/Sonixy-Connect-2.0.7-mac.dmg) |
 
-## 📲 Installation
+<details>
+<summary><b>Windows setup</b></summary>
 
-<details open>
-<summary><b>Android</b></summary>
-
-1. Download [**`Sonixy-v1.4.12-code24-release.apk`**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12/Sonixy-v1.4.12-code24-release.apk).
-2. Open the file from your notifications or file manager.
-3. Allow **"Install unknown apps"** if Android asks.
-4. Open Sonixy, paste a link, and press download.
+1. Install from the **Microsoft Store**, or run the `.exe` installer. On first launch, allow the admin prompt once so your phone can reach the PC on any network.
+2. On your phone, open the player, tap the computer icon, pick your PC and click **Allow** on the PC.
+3. That's it. It reconnects by itself next time, and keeps itself up to date.
 
 </details>
 
 <details>
-<summary><b>Windows</b></summary>
+<summary><b>Mac setup</b></summary>
 
-1. Install Sonixy Connect from the [**Microsoft Store**](https://apps.microsoft.com/detail/9N9PR4LNWMGZ), or download [**`Sonixy-Connect-Setup-2.0.8.exe`**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12-connect/Sonixy-Connect-Setup-2.0.8.exe).
-2. Run the installer (or open the Store page and click **Install**). On first launch, allow the admin prompt once so your phone can reach the PC on any network.
-3. On your phone, open the player, tap the cast icon, pick your PC and click **Allow** on the PC.
-4. Updates install automatically from then on.
+1. Open the `.dmg` and drag **Sonixy Connect** into Applications.
+2. The app isn't notarized by Apple, so macOS blocks the first launch: open **System Settings → Privacy & Security** and click **Open Anyway**. Then allow **Local Network** access.
+3. Pair from your phone like on Windows. The Mac version doesn't update itself: download new versions from the Releases page.
 
 </details>
+
+## 🚀 Getting started
+
+1. **Paste a link.** Copy a song, album, playlist or artist link from your music app, open Sonixy and tap **Use link from clipboard**. Sonixy shows what it found.
+2. **Download.** Tap **Download**. Turn on **Music video** first if you want the clip too.
+3. **Play.** Your music is in **Library**, organized and ready offline. Tap the 🎤 button in the player for lyrics, and **Translate** to read them in your language.
+
+> [!NOTE]
+> **Playing on your computer?** Open Sonixy Connect on the PC, then tap the computer icon in Sonixy's player. Same Wi-Fi, or plug the phone in with a USB cable.
+
+## ⚙️ How it works
+
+```
+  your link ──▶ read the song list ──▶ find each song ──▶ download ──▶ tag ──▶ your library
+  (Spotify, YouTube Music,            (right title AND     (in parallel,   (title, artist, album,
+   Deezer, Apple Music, ...)           right artist)        resumes)        cover, lyrics, video)
+                                                                                    │
+                                                         Sonixy Connect ◀───────────┘
+                                                      (Wi-Fi or USB cable)
+```
+
+- The app reads the link's public song list, then finds each song by title **and** artist, avoiding covers, remixes, live versions and hour-long mixes.
+- Downloads run in a background service, so they keep going with the screen off.
+- Everything is saved in `Music/Sonixy` on your phone, so other music apps can play it too.
+
+## 🔐 Privacy & security
+
+- **No ads, no analytics, no crash reporting, no accounts.**
+- The app only talks to the music sources you paste links from, lyrics providers, Google Translate (only when you tap Translate) and GitHub (update check).
+- Sonixy Connect only talks to your own phone, on your network or over the cable.
+- Full details in the [privacy policy](https://sonixy.bridgeapi.top/privacy/).
 
 <details>
-<summary><b>Mac</b></summary>
+<summary><b>Permissions and why they're needed</b></summary>
 
-1. Download [**`Sonixy-Connect-2.0.7-mac.dmg`**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12/Sonixy-Connect-2.0.7-mac.dmg) (one file for Intel and Apple silicon).
-2. Open it and drag **Sonixy Connect** into Applications.
-3. The app isn't notarized by Apple, so macOS blocks the first launch: open **System Settings → Privacy & Security** and click **Open Anyway**. Then allow **Local Network** access.
-4. Pair from your phone like on Windows. The Mac version doesn't update itself; download new versions from the Releases page.
+| Permission | Why |
+|---|---|
+| Internet | Download songs, covers, lyrics and videos |
+| Music and audio / storage | Save your music in `Music/Sonixy` and play it |
+| Notifications | Download progress and the player controls |
+| Foreground service | Keep downloads and playback running with the screen off |
+| Local network | Find Sonixy Connect on your computer |
 
 </details>
 
----
+## ⚠️ Limitations
+
+- **Not on Google Play.** Install the APK from this page or the website.
+- **Sources change.** If a service changes its site, a fix usually follows in a few days. Sonixy's download engine updates itself.
+- **Music videos** are only saved for songs that have an official one, and take more space (about 6 MB a minute at 720p).
+- **The Mac app** isn't notarized and doesn't update itself.
 
 ## 🔐 Verify your download
 
@@ -146,52 +175,69 @@ On a Mac: `shasum -a 256 Sonixy-Connect-2.0.7-mac.dmg`
 
 Hashes for older versions are in [`releases/README.md`](releases/README.md).
 
----
-
 ## ❓ FAQ
 
 <details>
 <summary><b>Is Sonixy free?</b></summary>
-Yes. Sonixy is free to download and use, with no ads, no subscription and no account.
+
+Yes. Free to download and use, with no ads, no subscription and no account.
 </details>
 
 <details>
-<summary><b>Is it on the Google Play Store?</b></summary>
-Not yet. Install the APK from the <a href="https://github.com/nourddinak/sonixy/releases/latest">Releases page</a>.
+<summary><b>How do I download a whole album or playlist to my Android phone?</b></summary>
+
+Copy the album or playlist link, open Sonixy and tap **Use link from clipboard**, then **Download**. Every song is saved with its tags and cover, in a playlist of the same name.
 </details>
 
 <details>
-<summary><b>Is Sonixy Connect on the Microsoft Store?</b></summary>
-Yes. Sonixy Connect for Windows is available on the <a href="https://apps.microsoft.com/detail/9N9PR4LNWMGZ">Microsoft Store</a>. You can also install it with the direct <code>.exe</code> above; both update automatically.
+<summary><b>Can I keep the music video too?</b></summary>
+
+Yes. Turn on **Music video** before downloading, or tap **⋯ → Get music video** on a song you already have. Turn on **Settings → Watch tab** for a full-screen feed of your clips.
+</details>
+
+<details>
+<summary><b>Where are my songs saved?</b></summary>
+
+In `Music/Sonixy` on your phone, one folder per album or playlist. In the app, **Library → Artists** lists each artist's songs album by album.
+</details>
+
+<details>
+<summary><b>How do I play my phone's music on my PC?</b></summary>
+
+Install **Sonixy Connect** on your PC or Mac, then tap the computer icon in Sonixy's player. It works over Wi-Fi or a USB cable, and both sides stay in sync.
+</details>
+
+<details>
+<summary><b>Is there a full PC version?</b></summary>
+
+Not yet. Sonixy Connect plays your phone's music on your computer; a full desktop app may come later.
 </details>
 
 <details>
 <summary><b>Android says the app is from an unknown source. Is it safe?</b></summary>
-That warning shows for every app installed outside the Play Store. Download only from this repo or the official website, and compare the SHA-256 hash above.
+
+That warning shows for every app installed outside Google Play. Download only from this page, the Microsoft Store or the official website, and compare the SHA-256 above.
 </details>
 
 <details>
 <summary><b>Is the source code available?</b></summary>
-No. Sonixy is freeware: the apps are free to use, but the source code is closed. See <a href="LICENSE">LICENSE</a>.
-</details>
 
----
+No. Sonixy is freeware: free to use, closed source. See [LICENSE](LICENSE).
+</details>
 
 ## 🛠️ Built with
 
-**Android:** Kotlin · Jetpack Compose · Media3 / ExoPlayer · Chaquopy (embedded Python) · Coroutines & Flow · Ktor · Material 3
+**Android:** Kotlin · Jetpack Compose · Media3 / ExoPlayer · Chaquopy (embedded Python) · Coroutines & Flow · Material 3
 **Desktop (Sonixy Connect):** Electron · React · Vite · WebSockets · Bonjour / mDNS
-**Engine:** Python · `yt-dlp` · SpotDL resolver · Mutagen tagger
-
----
+**Engine:** Python · `yt-dlp` · Mutagen
 
 ## ⚖️ Disclaimer
 
-Sonixy is a tool for personal use. Respect copyright and the terms of service of the platforms you download from. Only download content you have the right to. Sonixy is not affiliated with Spotify, YouTube, or any other platform named here.
+Sonixy is a tool for personal use. Respect copyright and the terms of service of the platforms you use, and only download content you have the right to. Sonixy is not affiliated with Spotify, YouTube, Apple, Deezer or any other service named here.
 
 ## 📄 License
 
-Sonixy is **freeware**: free to download and use, closed source. Redistribution, resale and reverse engineering are not allowed. See [`LICENSE`](LICENSE) for the full terms.
+Sonixy is **freeware**: free to download and use, closed source. Redistribution, resale and reverse engineering are not allowed. See [`LICENSE`](LICENSE).
 
 <div align="center">
 
