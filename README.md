@@ -87,8 +87,8 @@ Streaming apps rent you your music: songs disappear, downloads expire, and offli
 
 | Platform | Get it |
 | :--- | :--- |
-| **Windows** 10 / 11 | [**Microsoft Store**](https://apps.microsoft.com/detail/9N9PR4LNWMGZ) or [**Sonixy-Connect-Setup-2.0.8.exe**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12-connect/Sonixy-Connect-Setup-2.0.8.exe) |
-| **macOS** 12+ (Intel & Apple silicon) | [**Sonixy-Connect-2.0.7-mac.dmg**](https://github.com/nourddinak/sonixy/releases/download/v1.4.12/Sonixy-Connect-2.0.7-mac.dmg) |
+| **Windows** 10 / 11 | [**Microsoft Store**](https://apps.microsoft.com/detail/9N9PR4LNWMGZ) or [**Sonixy-Connect-Setup-2.0.8.exe**](https://github.com/nourddinak/sonixy/releases/download/v1.4.13/Sonixy-Connect-Setup-2.0.8.exe) |
+| **macOS** 12+ (Intel & Apple silicon) | [**Sonixy-Connect-2.0.8-mac.dmg**](https://github.com/nourddinak/sonixy/releases/download/v1.4.13/Sonixy-Connect-2.0.8-mac.dmg) |
 
 <details>
 <summary><b>Windows setup</b></summary>
@@ -162,16 +162,16 @@ Streaming apps rent you your music: songs disappear, downloads expire, and offli
 ## 🔐 Verify your download
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Sonixy-v1.4.12-code24-release.apk
+Get-FileHash -Algorithm SHA256 .\Sonixy-v1.4.13-code25-release.apk
 ```
 
-On a Mac: `shasum -a 256 Sonixy-Connect-2.0.7-mac.dmg`
+On a Mac: `shasum -a 256 Sonixy-Connect-2.0.8-mac.dmg`
 
 | File | SHA-256 |
 | :--- | :--- |
-| `Sonixy-v1.4.12-code24-release.apk` | `32D0D603B91A1B0A004A0EC5BBBC6C04E632A2DB77F2E39F1778707441DDC3FD` |
+| `Sonixy-v1.4.13-code25-release.apk` | `A8542A9BBD638A66D254F3AFD3E47A8D9762083D06F53985B8EEEBBC082AF667` |
 | `Sonixy-Connect-Setup-2.0.8.exe` | `C96B1B82F183C2136098E1997EDEEB915EDF0E905547F487BFCBA7FBE836FA4E` |
-| `Sonixy-Connect-2.0.7-mac.dmg` | `30602ABD9544016D12B00EE4DFD03E7B0933390701E5D8E4B16657DEC0C6DE25` |
+| `Sonixy-Connect-2.0.8-mac.dmg` | `97CD8335E5CED4D2A52FB0BBC286F30698C3857172B4275CCC81BD0FE3D66642` |
 
 Hashes for older versions are in [`releases/README.md`](releases/README.md).
 

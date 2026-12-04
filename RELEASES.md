@@ -1,5 +1,24 @@
 # Sonixy Releases
 
+## v1.4.13
+
+- File: `Sonixy-v1.4.13-code25-release.apk` (also `Sonixy-v1.4.13-code25-release.aab`)
+- Version name: `1.4.13`
+- Version code: `25`
+- Application ID: `com.nourddinak.sonixy`
+- SHA-256: `A8542A9BBD638A66D254F3AFD3E47A8D9762083D06F53985B8EEEBBC082AF667`
+- AAB SHA-256: `5C220B9E6274FC4DC53981435F376D85F017BAAC1CE4701992A3C9182C5516A2`
+
+**Sonixy Connect 2.0.8** (unchanged, included in this release)
+- Windows: `Sonixy-Connect-Setup-2.0.8.exe`, auto-updater `latest.yml`, also on the [Microsoft Store](https://apps.microsoft.com/detail/9N9PR4LNWMGZ)
+  - SHA-256: `C96B1B82F183C2136098E1997EDEEB915EDF0E905547F487BFCBA7FBE836FA4E`
+- Mac: `Sonixy-Connect-2.0.8-mac.dmg`
+  - SHA-256: `97CD8335E5CED4D2A52FB0BBC286F30698C3857172B4275CCC81BD0FE3D66642`
+
+### Release Notes
+
+- **Albums stay together:** songs downloaded from an album link all get the album's real name (not sometimes the single's, named after the song) and one shared album artist, so songs with a featured artist no longer split off into their own album. Reported in [#2](https://github.com/nourddinak/sonixy/issues/2).
+
 ## Sonixy Connect 2.0.8 (release `v1.4.12-connect`)
 
 - Windows: `Sonixy-Connect-Setup-2.0.8.exe`, auto-updater `latest.yml`
