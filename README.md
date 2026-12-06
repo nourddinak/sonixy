@@ -4,7 +4,7 @@
 
 # Sonixy
 
-### Paste a link. Keep the music. Play it anywhere.
+### Paste a link. Keep the music. Listen anywhere.
 
 A free music downloader and offline player for Android. Paste a song, album, playlist or artist link and get clean, tagged files with cover art, synced lyrics and even the music video. Then play them through your PC or Mac with **Sonixy Connect**.
 
@@ -27,6 +27,8 @@ A free music downloader and offline player for Android. Paste a song, album, pla
 [Install](#-install) &nbsp;·&nbsp;
 [FAQ](#-faq) &nbsp;·&nbsp;
 [Changelog](RELEASES.md)
+
+🌍 **English** · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Português (Brasil)](docs/i18n/README.pt-BR.md) · [Português (Portugal)](docs/i18n/README.pt-PT.md) · [Italiano](docs/i18n/README.it.md) · [Русский](docs/i18n/README.ru.md) · [العربية](docs/i18n/README.ar.md) · [简体中文](docs/i18n/README.zh-CN.md) · [繁體中文](docs/i18n/README.zh-TW.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [हिन्दी](docs/i18n/README.hi.md) · [Türkçe](docs/i18n/README.tr.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [ไทย](docs/i18n/README.th.md) · [Polski](docs/i18n/README.pl.md) · [Nederlands](docs/i18n/README.nl.md) · [Українська](docs/i18n/README.uk.md) · [فارسی](docs/i18n/README.fa.md) · [اردو](docs/i18n/README.ur.md) · [বাংলা](docs/i18n/README.bn.md) · [עברית](docs/i18n/README.he.md) · [Ελληνικά](docs/i18n/README.el.md) · [Čeština](docs/i18n/README.cs.md) · [Svenska](docs/i18n/README.sv.md) · [Dansk](docs/i18n/README.da.md) · [Suomi](docs/i18n/README.fi.md) · [Norsk](docs/i18n/README.no.md) · [Magyar](docs/i18n/README.hu.md) · [Română](docs/i18n/README.ro.md) · [Български](docs/i18n/README.bg.md) · [Српски](docs/i18n/README.sr.md) · [Hrvatski](docs/i18n/README.hr.md) · [Slovenčina](docs/i18n/README.sk.md) · [Slovenščina](docs/i18n/README.sl.md) · [Lietuvių](docs/i18n/README.lt.md) · [Latviešu](docs/i18n/README.lv.md) · [Eesti](docs/i18n/README.et.md) · [Bahasa Melayu](docs/i18n/README.ms.md) · [Filipino](docs/i18n/README.fil.md) · [Kiswahili](docs/i18n/README.sw.md) · [தமிழ்](docs/i18n/README.ta.md) · [తెలుగు](docs/i18n/README.te.md) · [मराठी](docs/i18n/README.mr.md) · [ગુજરાતી](docs/i18n/README.gu.md) · [ಕನ್ನಡ](docs/i18n/README.kn.md) · [മലയാളം](docs/i18n/README.ml.md) · [ਪੰਜਾਬੀ](docs/i18n/README.pa.md) · [አማርኛ](docs/i18n/README.am.md) · [Azərbaycanca](docs/i18n/README.az.md) · [Қазақша](docs/i18n/README.kk.md) · [Oʻzbekcha](docs/i18n/README.uz.md) · [ქართული](docs/i18n/README.ka.md) · [Հայերեն](docs/i18n/README.hy.md) · [नेपाली](docs/i18n/README.ne.md) · [සිංහල](docs/i18n/README.si.md) · [ខ្មែរ](docs/i18n/README.km.md) · [မြန်မာ](docs/i18n/README.my.md) · [Català](docs/i18n/README.ca.md) · [Hausa](docs/i18n/README.ha.md) · [Yorùbá](docs/i18n/README.yo.md) · [isiZulu](docs/i18n/README.zu.md)
 
 <br/>
 
