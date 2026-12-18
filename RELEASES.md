@@ -1,5 +1,28 @@
 # Sonixy Releases
 
+## v1.4.15
+
+- File: `Sonixy-v1.4.15-code27-release.apk` (also `Sonixy-v1.4.15-code27-release.aab`)
+- Version name: `1.4.15`
+- Version code: `27`
+- Application ID: `com.nourddinak.sonixy`
+- SHA-256: `0D72458983C5D9418E1935AE0539EB4BFBBE599A2A7C0A9BB402F6C4AB357295`
+- AAB SHA-256: `F4683AAC4260FAA67335216313AFB79E1CCE41E1445002AAA34B60E599111207`
+
+**Sonixy Connect 2.0.8** (unchanged, included in this release)
+- Windows: `Sonixy-Connect-Setup-2.0.8.exe`, auto-updater `latest.yml`, also on the [Microsoft Store](https://apps.microsoft.com/detail/9N9PR4LNWMGZ)
+  - SHA-256: `C96B1B82F183C2136098E1997EDEEB915EDF0E905547F487BFCBA7FBE836FA4E`
+- Mac: `Sonixy-Connect-2.0.8-mac.dmg`
+  - SHA-256: `97CD8335E5CED4D2A52FB0BBC286F30698C3857172B4275CCC81BD0FE3D66642`
+
+### Release Notes
+
+- **New, faster downloader:** downloads now run on a new engine built for speed. Playlists and albums finish much sooner (in tests up to 4x faster on Spotify and YouTube playlists, and about 9x faster on Mixcloud mixes).
+- **More playlists:** Apple Music and TIDAL playlists now download too.
+- **Each song keeps its own cover:** songs from a Spotify playlist get their own album cover instead of the playlist picture.
+- **Steadier when YouTube is busy:** when YouTube asks Sonixy to slow down, it pauses briefly and tries again instead of failing the song.
+- **Dailymotion audio** now saves as a proper audio file, and more songs from Deezer and TIDAL find their match.
+
 ## v1.4.13
 
 - File: `Sonixy-v1.4.13-code25-release.apk` (also `Sonixy-v1.4.13-code25-release.aab`)
