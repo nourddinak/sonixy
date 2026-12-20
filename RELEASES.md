@@ -1,5 +1,28 @@
 # Sonixy Releases
 
+## v1.4.16
+
+- File: `Sonixy-v1.4.16-code28-release.apk` (also `Sonixy-v1.4.16-code28-release.aab`)
+- Version name: `1.4.16`
+- Version code: `28`
+- Application ID: `com.nourddinak.sonixy`
+- SHA-256: `5620320F1460821A347119787AED4BB18A7557D618E34FF5AA88BEDB69A4AB18`
+- AAB SHA-256: `C7DABC172EBFEFCA47F84370BB8FD25E6AC690CC46EC688DA6A97C06A4250D65`
+
+**Sonixy Connect 2.0.8** (unchanged, included in this release)
+- Windows: `Sonixy-Connect-Setup-2.0.8.exe`, auto-updater `latest.yml`, also on the [Microsoft Store](https://apps.microsoft.com/detail/9N9PR4LNWMGZ)
+  - SHA-256: `C96B1B82F183C2136098E1997EDEEB915EDF0E905547F487BFCBA7FBE836FA4E`
+- Mac: `Sonixy-Connect-2.0.8-mac.dmg`
+  - SHA-256: `463648F2B2A31A98075958BDCC75B18AAFB231668F0FF9478D28359328DD9AA4`
+
+### Release Notes
+
+- **Download progress in the status bar:** on Android 16 a download shows as a live progress chip in the status bar, and in the island on phones that have one. It reads "Downloading Song A, Song B" with a percent that moves while each song downloads. Older Android versions keep the usual progress notification.
+- **The download notification stays put:** it no longer disappears in the middle of a playlist, and the percent never jumps backwards.
+- **Recent downloads show covers:** albums and playlists appear in Recent downloads again, with their cover. Single songs show the song's name and cover instead of "Singles".
+- **Music videos are back:** downloads run on the engine from 1.4.14 again, which also saves the official music video when that setting is on.
+- **Smoother app:** switching between Home, Library and Settings is quicker and smoother, and the toggles have a new springy look.
+
 ## v1.4.15
 
 - File: `Sonixy-v1.4.15-code27-release.apk` (also `Sonixy-v1.4.15-code27-release.aab`)
