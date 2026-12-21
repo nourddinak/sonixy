@@ -1,5 +1,25 @@
 # Sonixy Releases
 
+## v1.4.17
+
+- File: `Sonixy-v1.4.17-code29-release.apk`
+- Version name: `1.4.17`
+- Version code: `29`
+- Application ID: `com.nourddinak.sonixy`
+- SHA-256: `95727980FB7DFBD685930E9C4D3A309DC6E7827CB1A48EE20182D7F01536EE8B`
+
+**Sonixy Connect 2.0.8** (unchanged, included in this release)
+- Windows: `Sonixy-Connect-Setup-2.0.8.exe`, auto-updater `latest.yml`, also on the [Microsoft Store](https://apps.microsoft.com/detail/9N9PR4LNWMGZ)
+  - SHA-256: `C96B1B82F183C2136098E1997EDEEB915EDF0E905547F487BFCBA7FBE836FA4E`
+- Mac: `Sonixy-Connect-2.0.8-mac.dmg`
+  - SHA-256: `463648F2B2A31A98075958BDCC75B18AAFB231668F0FF9478D28359328DD9AA4`
+
+### Release Notes
+
+- **One-tap updates:** on Android 12 and newer, tapping Update in Sonixy downloads and installs the new version without Android's "Cancel / Install" screen. Sonixy closes when the update is in; open it again to use the new version. Older Android versions, and some phone brands, still show Android's install screen once.
+- **Clearer update screen:** it shows the download progress, then "Installing".
+- **Permission asked first:** if Sonixy isn't allowed to install apps yet, it asks before downloading the update, not after.
+
 ## v1.4.16
 
 - File: `Sonixy-v1.4.16-code28-release.apk` (also `Sonixy-v1.4.16-code28-release.aab`)

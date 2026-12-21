@@ -89,8 +89,8 @@ Streaming apps rent you your music: songs disappear, downloads expire, and offli
 
 | Platform | Get it |
 | :--- | :--- |
-| **Windows** 10 / 11 | [**Microsoft Store**](https://apps.microsoft.com/detail/9N9PR4LNWMGZ) or [**Sonixy-Connect-Setup-2.0.8.exe**](https://github.com/nourddinak/sonixy/releases/download/v1.4.16/Sonixy-Connect-Setup-2.0.8.exe) |
-| **macOS** 12+ (Intel & Apple silicon) | [**Sonixy-Connect-2.0.8-mac.dmg**](https://github.com/nourddinak/sonixy/releases/download/v1.4.16/Sonixy-Connect-2.0.8-mac.dmg) |
+| **Windows** 10 / 11 | [**Microsoft Store**](https://apps.microsoft.com/detail/9N9PR4LNWMGZ) or [**Sonixy-Connect-Setup-2.0.8.exe**](https://github.com/nourddinak/sonixy/releases/download/v1.4.17/Sonixy-Connect-Setup-2.0.8.exe) |
+| **macOS** 12+ (Intel & Apple silicon) | [**Sonixy-Connect-2.0.8-mac.dmg**](https://github.com/nourddinak/sonixy/releases/download/v1.4.17/Sonixy-Connect-2.0.8-mac.dmg) |
 
 <details>
 <summary><b>Windows setup</b></summary>
@@ -164,14 +164,14 @@ Streaming apps rent you your music: songs disappear, downloads expire, and offli
 ## 🔐 Verify your download
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Sonixy-v1.4.16-code28-release.apk
+Get-FileHash -Algorithm SHA256 .\Sonixy-v1.4.17-code29-release.apk
 ```
 
 On a Mac: `shasum -a 256 Sonixy-Connect-2.0.8-mac.dmg`
 
 | File | SHA-256 |
 | :--- | :--- |
-| `Sonixy-v1.4.16-code28-release.apk` | `5620320F1460821A347119787AED4BB18A7557D618E34FF5AA88BEDB69A4AB18` |
+| `Sonixy-v1.4.17-code29-release.apk` | `95727980FB7DFBD685930E9C4D3A309DC6E7827CB1A48EE20182D7F01536EE8B` |
 | `Sonixy-Connect-Setup-2.0.8.exe` | `C96B1B82F183C2136098E1997EDEEB915EDF0E905547F487BFCBA7FBE836FA4E` |
 | `Sonixy-Connect-2.0.8-mac.dmg` | `97CD8335E5CED4D2A52FB0BBC286F30698C3857172B4275CCC81BD0FE3D66642` |
 
